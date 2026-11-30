@@ -101,6 +101,7 @@
       "https://www.bok.or.kr/portal/bbs/B0000357/view.do?nttId=10077394&menuNo=201127"
     ],
     "mckinsey": [
+      "https://www.mckinsey.com/industries/retail/our-insights/state-of-fashion",
       "https://www.mckinsey.com/uk/our-insights/a-blueprint-for-the-united-kingdoms-next-era-of-growth",
       "https://www.mckinsey.com/capabilities/people-and-organization/our-insights/the-ai-readiness-gap",
       "https://www.mckinsey.com/industries/industrials/our-insights/regaining-the-competitiveness-of-europes-industrials-the-european-way",
@@ -154,6 +155,7 @@
       "https://www.ey.com/ko_kr/insights/geostrategy/geopolitical-risks-and-korean-supply-chains"
     ],
     "kita": [
+      "no=2997",
       "no=3000",
       "no=2998",
       "no=2996",
@@ -169,6 +171,7 @@
       "no=2981"
     ],
     "kcci": [
+      "SEQ_NO_C010=20120946294",
       "SEQ_NO_C010=20120946274",
       "SEQ_NO_C010=20120946255",
       "SEQ_NO_C010=20120946254",
@@ -191,8 +194,12 @@
       "SEQ_NO_C010=20120945934"
     ],
     "korea-expdoc": [
+      "docId=41966",
+      "docId=41969",
       "docId=41964",
+      "docId=41973",
       "docId=41963",
+      "docId=41974",
       "docId=41962",
       "docId=41965",
       "docId=41961",
@@ -211,6 +218,7 @@
       "docId=41929"
     ],
     "hri": [
+      "https://www.hri.co.kr/kor/report/view/97841",
       "https://www.hri.co.kr/kor/report/view/97840",
       "https://www.hri.co.kr/kor/report/view/97839",
       "https://www.hri.co.kr/kor/report/view/97838",
@@ -247,15 +255,16 @@
       "https://www.strategy-business.com/article/How-neocloud-Nscale-is-navigating-the-AI-infrastructure-boom",
       "https://www.strategy-business.com/article/Focusing-on-missions",
       "https://www.strategy-business.com/article/Power-moves",
-      "https://www.strategy-business.com/article/Why-do-large-projects-go-over-budget",
-      "https://www.strategy-business.com/article/Robotic-seals-and-bionic-limbs-How-Japan-is-creating-opportunity-for-medtech",
-      "https://www.strategy-business.com/article/07306",
-      "https://www.strategy-business.com/article/00199",
+      "https://www.strategy-business.com/article/How-Fearless-Organizations-Succeed",
       "https://www.strategy-business.com/article/00318",
       "https://www.strategy-business.com/article/A-Guide-to-Organization-Design",
+      "https://www.strategy-business.com/article/07306",
+      "https://www.strategy-business.com/article/Using-Neuroscience-to-Make-Feedback-Work-and-Feel-Better",
+      "https://www.strategy-business.com/article/Why-do-large-projects-go-over-budget",
+      "https://www.strategy-business.com/article/Robotic-seals-and-bionic-limbs-How-Japan-is-creating-opportunity-for-medtech",
+      "https://www.strategy-business.com/article/00199",
       "https://www.strategy-business.com/article/11518",
       "https://www.strategy-business.com/article/Melissa-Snovers-Recipe-for-Sweet-Success",
-      "https://www.strategy-business.com/article/How-Fearless-Organizations-Succeed",
       "https://www.strategy-business.com/article/The-case-for-general-excellence",
       "https://www.strategy-business.com/article/16459",
       "https://www.strategy-business.com/article/09306",
@@ -263,8 +272,7 @@
       "https://www.strategy-business.com/article/00128",
       "https://www.strategy-business.com/article/07402",
       "https://www.strategy-business.com/article/Who-Will-Insure-Self-Driving-Cars",
-      "https://www.strategy-business.com/article/00275",
-      "https://www.strategy-business.com/article/Using-Neuroscience-to-Make-Feedback-Work-and-Feel-Better"
+      "https://www.strategy-business.com/article/00275"
     ],
     "samil-pwc": [
       "https://www.pwc.com/kr/ko/insights/industry-focus/deals-article-nov2026-1.html",
