@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T13:11:38.077Z",
+  "updatedAt": "2026-12-01T20:41:26.730Z",
   "categories": {
     "institute": "정출연·연구기관",
     "consulting": "컨설팅펌",
@@ -24,9 +24,8 @@
       "category": "institute",
       "url": "https://www.kiep.go.kr/gallery.es?mid=a10101010000&bid=0001",
       "health": {
-        "ok": true,
-        "listed": 10,
-        "new": 0
+        "ok": false,
+        "error": "The operation was aborted due to timeout"
       }
     },
     {
@@ -59,7 +58,7 @@
       "health": {
         "ok": true,
         "listed": 10,
-        "new": 1
+        "new": 0
       }
     },
     {
@@ -81,7 +80,7 @@
       "health": {
         "ok": true,
         "listed": 10,
-        "new": 1
+        "new": 0
       }
     },
     {
@@ -125,7 +124,7 @@
       "health": {
         "ok": true,
         "listed": 15,
-        "new": 1
+        "new": 2
       }
     },
     {
@@ -156,8 +155,8 @@
       "url": "https://www.strategy-business.com/",
       "health": {
         "ok": true,
-        "listed": 8,
-        "new": 0
+        "listed": 5,
+        "new": 1
       }
     },
     {
@@ -178,7 +177,7 @@
       "health": {
         "ok": true,
         "listed": 10,
-        "new": 1
+        "new": 0
       }
     },
     {
@@ -194,6 +193,11 @@
     }
   ],
   "days": [
+    {
+      "date": "2026-12-02",
+      "count": 2,
+      "headline": "불확실한 시장, 선별과 사전 대응이 답이에요"
+    },
     {
       "date": "2026-11-30",
       "count": 3,
