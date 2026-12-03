@@ -13,6 +13,7 @@
       "pub_no=19189"
     ],
     "kiep": [
+      "list_no=12721",
       "list_no=12704",
       "list_no=12707",
       "list_no=12632",
@@ -101,7 +102,10 @@
       "https://www.bok.or.kr/portal/bbs/B0000357/view.do?nttId=10077394&menuNo=201127"
     ],
     "mckinsey": [
+      "https://www.mckinsey.com/industries/public-sector/our-insights/how-federal-leaders-can-help-unlock-us-defense-manufacturing",
+      "https://www.mckinsey.com/capabilities/strategy-and-corporate-finance/our-insights/the-ai-value-gap-adoption-everywhere-value-still-emerging",
       "https://www.mckinsey.com/capabilities/operations/our-insights/agentic-supply-chain-a-new-operating-model-for-a-volatile-world",
+      "https://www.mckinsey.com/capabilities/quantumblack/our-insights/fixing-the-ai-bottleneck-get-more-value-from-the-compute-you-already-have",
       "https://www.mckinsey.com/industries/packaging-and-paper/our-insights/the-outlook-for-packaging-demand-in-na-lessons-from-grocery",
       "https://www.mckinsey.com/industries/life-sciences/our-insights/the-pharma-operations-reset-choosing-what-matters",
       "https://www.mckinsey.com/capabilities/operations/how-we-help-clients/how-m-group-built-a-platform-led-operating-model-to-deliver-better-and-faster-outcomes-for-its-clients",
@@ -109,7 +113,6 @@
       "https://www.mckinsey.com/industries/industrials/our-insights/how-cash-optimization-can-make-ai-pay-for-itself",
       "https://www.mckinsey.com/industries/social-sector/our-insights/executive-brief-how-ohio-can-play-to-win-in-the-next-economy",
       "https://www.mckinsey.com/uk/our-insights/a-blueprint-for-the-united-kingdoms-next-era-of-growth",
-      "https://www.mckinsey.com/capabilities/quantumblack/our-insights/fixing-the-ai-bottleneck-get-more-value-from-the-compute-you-already-have",
       "https://www.mckinsey.com/capabilities/people-and-organization/our-insights/the-ai-readiness-gap",
       "https://www.mckinsey.com/industries/industrials/our-insights/regaining-the-competitiveness-of-europes-industrials-the-european-way",
       "https://www.mckinsey.com/capabilities/strategy-and-corporate-finance/our-insights/global-economics-intelligence",
@@ -162,6 +165,7 @@
       "https://www.ey.com/ko_kr/insights/geostrategy/geopolitical-risks-and-korean-supply-chains"
     ],
     "kita": [
+      "no=3001",
       "no=2997",
       "no=3000",
       "no=2998",
@@ -178,6 +182,7 @@
       "no=2981"
     ],
     "kcci": [
+      "SEQ_NO_C010=20120946334",
       "SEQ_NO_C010=20120946314",
       "SEQ_NO_C010=20120946294",
       "SEQ_NO_C010=20120946274",
@@ -264,6 +269,9 @@
       "https://www.strategy-business.com/article/Focusing-on-missions",
       "https://www.strategy-business.com/article/Power-moves",
       "https://www.strategy-business.com/article/Rethinking-total-reward-strategies",
+      "https://www.strategy-business.com/article/09306",
+      "https://www.strategy-business.com/article/11518",
+      "https://www.strategy-business.com/article/The-New-Fortune-at-the-Bottom-of-the-Pyramid",
       "https://www.strategy-business.com/article/How-Fearless-Organizations-Succeed",
       "https://www.strategy-business.com/article/00318",
       "https://www.strategy-business.com/article/A-Guide-to-Organization-Design",
@@ -272,11 +280,9 @@
       "https://www.strategy-business.com/article/Why-do-large-projects-go-over-budget",
       "https://www.strategy-business.com/article/Robotic-seals-and-bionic-limbs-How-Japan-is-creating-opportunity-for-medtech",
       "https://www.strategy-business.com/article/00199",
-      "https://www.strategy-business.com/article/11518",
       "https://www.strategy-business.com/article/Melissa-Snovers-Recipe-for-Sweet-Success",
       "https://www.strategy-business.com/article/The-case-for-general-excellence",
       "https://www.strategy-business.com/article/16459",
-      "https://www.strategy-business.com/article/09306",
       "https://www.strategy-business.com/article/00344",
       "https://www.strategy-business.com/article/00128",
       "https://www.strategy-business.com/article/07402",
