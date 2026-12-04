@@ -1,0 +1,131 @@
+{
+  "date": "2026-12-04",
+  "reports": [
+    {
+      "id": "2dc109c472",
+      "sourceId": "mckinsey",
+      "sourceName": "McKinsey & Company",
+      "category": "consulting",
+      "topic": "정책",
+      "org": null,
+      "title": "Not too big or too small: The Goldilocks level for rewiring government",
+      "url": "https://www.mckinsey.com/industries/public-sector/our-insights/not-too-big-or-too-small-the-goldilocks-level-for-rewiring-government",
+      "pdfUrl": null,
+      "publishedAt": "2026-12-03",
+      "partial": false,
+      "summary": {
+        "one_line": "정부 디지털 전환은 '엔드투엔드 영역' 단위가 가장 알맞아요.",
+        "key_points": [
+          "정부 디지털 전환을 키우려면 변화의 단위를 어떻게 잡느냐가 중요하다고 해요.",
+          "개별 활용 사례(유스케이스)는 너무 작고, 기관 전체는 너무 크다고 봐요.",
+          "처음부터 끝까지 이어지는 업무 영역(도메인) 단위가 알맞은 수준이라고 제안해요."
+        ],
+        "insights": [
+          "작은 시범사업만 늘리거나 기관 전체를 한꺼번에 바꾸는 방식보다, 업무 흐름 전체를 묶어 바꾸는 방식이 확산에 더 유리하다는 뜻이에요.",
+          "변화의 단위를 정하는 일이 기술 선택만큼 전환 성패에 중요하다는 점을 보여줘요."
+        ],
+        "implications": "[\"디지털 전환을 추진할 때 개별 과제나 기관 전체 대신, 서비스가 이어지는 업무 영역을 단위로 계획해 보세요. 다만 본문을 확인하지 못해 세부 내용은 원문에서 확인이 필요해요.\", \"본문 없이 제목과 설명만으로 정리한 내용이에요.\"]",
+        "keywords": [
+          "정부 디지털 전환",
+          "엔드투엔드 도메인",
+          "확산"
+        ],
+        "audience": "정부 디지털 전환 담당 공무원, 공공 부문 컨설턴트"
+      }
+    },
+    {
+      "id": "381dbee83b",
+      "sourceId": "mckinsey",
+      "sourceName": "McKinsey & Company",
+      "category": "consulting",
+      "topic": "경제",
+      "org": null,
+      "title": "AI is changing the way consumers shop. Are CMOs ready?",
+      "url": "https://www.mckinsey.com/capabilities/growth-marketing-and-sales/our-insights/ai-is-changing-the-way-consumers-shop-are-cmos-ready",
+      "pdfUrl": null,
+      "publishedAt": "2026-12-03",
+      "partial": false,
+      "summary": {
+        "one_line": "AI 쇼핑 시대에 캠페인 중심 마케팅은 한계에 놓였어요.",
+        "key_points": [
+          "AI가 소비자의 쇼핑 방식을 바꾸면서 캠페인 중심 마케팅 시대가 빠르게 저물고 있어요.",
+          "마케팅 조직 중 일하는 방식을 새로 짠 곳은 10% 미만이에요.",
+          "CMO가 이 격차를 좁히는 데 도움이 되는 핵심 역량 다섯 가지를 제시해요."
+        ],
+        "insights": [
+          "AI 쇼핑 변화에 비해 마케팅 조직의 대응이 크게 늦어, 먼저 바꾸는 기업이 유리할 수 있어요.",
+          "단순히 도구를 도입하는 것만으로는 부족하고, 일하는 방식 자체를 다시 짜야 한다는 뜻이에요."
+        ],
+        "implications": "본문을 확인하지 못해 다섯 가지 역량의 구체적 내용은 알 수 없어요. 원문에서 역량 목록을 확인하고, 우리 마케팅 조직의 운영 방식을 점검해 보세요.",
+        "keywords": [
+          "AI 쇼핑",
+          "CMO",
+          "캠페인 중심 마케팅"
+        ],
+        "audience": "CMO, 마케팅·커머스 책임자"
+      }
+    },
+    {
+      "id": "68497ed77b",
+      "sourceId": "mckinsey",
+      "sourceName": "McKinsey & Company",
+      "category": "consulting",
+      "topic": "경제",
+      "org": null,
+      "title": "Geopolitics and the geometry of global trade: December 2026 update",
+      "url": "https://www.mckinsey.com/mgi/our-research/global-trade-regional-updates",
+      "pdfUrl": null,
+      "publishedAt": "2026-12-03",
+      "partial": false,
+      "summary": {
+        "one_line": "지정학 변화가 세계 무역 구조를 어떻게 바꾸는지 짚은 업데이트예요.",
+        "key_points": [
+          "맥킨지글로벌연구소(MGI)가 2026년 12월에 낸 세계 무역 지역별 업데이트예요.",
+          "제목상 지정학 갈등이 세계 무역의 '지형(geometry)', 즉 교역 흐름의 구조에 미치는 영향을 다뤄요.",
+          "본문을 확인하지 못해 구체적인 수치와 지역별 결론은 알 수 없어요."
+        ],
+        "insights": [
+          "지정학 요인이 무역 흐름을 재편하는 핵심 변수로 다뤄지고 있다는 점을 보여줘요.",
+          "세부 수치는 확인되지 않아 해석은 원문을 본 뒤에 확정해야 해요."
+        ],
+        "implications": "공급망이나 수출입 전략을 짜는 실무자는 원문에서 지역별 교역 변화 데이터를 직접 확인해 보세요. 이 요약만으로 판단하지 않는 게 좋아요.",
+        "keywords": [
+          "지정학",
+          "글로벌 무역",
+          "공급망"
+        ],
+        "audience": "수출입 기업, 공급망·무역 전략 담당자"
+      }
+    }
+  ],
+  "digest": {
+    "headline": "바뀐 환경에 맞춰 일하는 틀을 다시 짜요",
+    "themes": [
+      {
+        "title": "일하는 방식 다시 짜기",
+        "summary": "정부는 업무 흐름 전체를 묶는 단위로, 마케팅은 캠페인 중심에서 AI 쇼핑에 맞는 방식으로 바꿔야 한다고 봐요. 도구 도입보다 일의 구조를 바꾸는 데 초점이 있어요.",
+        "report_ids": [
+          "2dc109c472",
+          "381dbee83b"
+        ]
+      },
+      {
+        "title": "외부 환경 변화에 대응",
+        "summary": "AI 쇼핑과 지정학 변화처럼 바깥 환경이 빠르게 바뀌고 있어요. 소비자 행동과 세계 무역 구조가 흔들리며 기업과 조직의 대응이 필요해져요.",
+        "report_ids": [
+          "381dbee83b",
+          "68497ed77b"
+        ]
+      }
+    ],
+    "insights": [
+      "세 보고서 모두 개별 기술이나 사건보다 조직이 변화의 '단위'와 구조를 어떻게 잡느냐를 성패의 열쇠로 봐요.",
+      "환경 변화는 이미 빠른데 조직 대응은 느리다는 점이 공통이라, 먼저 구조를 바꾸는 쪽이 유리할 수 있어요."
+    ],
+    "watch": [
+      "정부 전환에서 엔드투엔드 영역 방식이 실제로 얼마나 확산되는지 지켜봐요.",
+      "무역 업데이트의 세부 수치가 확인되면 지정학 영향의 크기를 다시 해석해야 해요."
+    ]
+  },
+  "generatedAt": "2026-12-04T04:01:36.671Z"
+}
