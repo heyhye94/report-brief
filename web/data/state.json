@@ -1,6 +1,7 @@
 {
   "seen": {
     "kdi": [
+      "pub_no=19303",
       "pub_no=19298",
       "pub_no=19309",
       "pub_no=19282",
@@ -102,6 +103,8 @@
       "https://www.bok.or.kr/portal/bbs/B0000357/view.do?nttId=10077394&menuNo=201127"
     ],
     "mckinsey": [
+      "https://www.mckinsey.com/industries/consumer-packaged-goods/our-insights/the-new-cpg-growth-equation-global-scale-local-relevance",
+      "https://www.mckinsey.com/industries/financial-services/our-insights/where-trailblazer-meets-tradition-figen-ulgen-at-daiichi-life-group",
       "https://www.mckinsey.com/capabilities/sustainability/our-insights/reflections-from-cop31-for-companies-a-practical-shift-to-action",
       "https://www.mckinsey.com/industries/public-sector/our-insights/heeding-the-call-to-serve-an-interview-with-doug-beck",
       "https://www.mckinsey.com/capabilities/strategy-and-corporate-finance/our-insights/bridging-the-ai-value-gap",
@@ -173,6 +176,8 @@
       "https://www.ey.com/ko_kr/insights/geostrategy/geopolitical-risks-and-korean-supply-chains"
     ],
     "kita": [
+      "no=3005",
+      "no=3004",
       "no=3003",
       "no=3001",
       "no=2997",
@@ -191,6 +196,9 @@
       "no=2981"
     ],
     "kcci": [
+      "SEQ_NO_C010=20120946396",
+      "SEQ_NO_C010=20120946395",
+      "SEQ_NO_C010=20120946394",
       "SEQ_NO_C010=20120946374",
       "SEQ_NO_C010=20120946354",
       "SEQ_NO_C010=20120946334",
@@ -218,7 +226,17 @@
       "SEQ_NO_C010=20120945934"
     ],
     "korea-expdoc": [
+      "docId=41990",
+      "docId=41989",
+      "docId=41984",
+      "docId=41980",
+      "docId=41979",
+      "docId=41978",
+      "docId=41987",
+      "docId=41977",
+      "docId=41976",
       "docId=41966",
+      "docId=41988",
       "docId=41969",
       "docId=41964",
       "docId=41973",
@@ -281,11 +299,11 @@
       "https://www.strategy-business.com/article/Focusing-on-missions",
       "https://www.strategy-business.com/article/Power-moves",
       "https://www.strategy-business.com/article/Rethinking-total-reward-strategies",
+      "https://www.strategy-business.com/article/00344",
+      "https://www.strategy-business.com/article/How-Fearless-Organizations-Succeed",
       "https://www.strategy-business.com/article/The-New-Fortune-at-the-Bottom-of-the-Pyramid",
       "https://www.strategy-business.com/article/10-Principles-of-Strategic-Leadership",
       "https://www.strategy-business.com/article/Robotic-seals-and-bionic-limbs-How-Japan-is-creating-opportunity-for-medtech",
-      "https://www.strategy-business.com/article/00344",
-      "https://www.strategy-business.com/article/How-Fearless-Organizations-Succeed",
       "https://www.strategy-business.com/article/11518",
       "https://www.strategy-business.com/article/09306",
       "https://www.strategy-business.com/article/00318",
