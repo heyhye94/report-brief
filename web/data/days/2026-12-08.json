@@ -1,0 +1,107 @@
+{
+  "date": "2026-12-08",
+  "reports": [
+    {
+      "id": "c7c57064c1",
+      "sourceId": "mckinsey",
+      "sourceName": "McKinsey & Company",
+      "category": "consulting",
+      "topic": "경제",
+      "org": null,
+      "title": "Granularity of growth in a turbulent era",
+      "url": "https://www.mckinsey.com/capabilities/strategy-and-corporate-finance/our-insights/granularity-of-growth-in-a-turbulent-era",
+      "pdfUrl": null,
+      "publishedAt": "2026-12-08",
+      "partial": false,
+      "summary": {
+        "one_line": "지난 10년의 성장 동력이 약해지고 새 기회가 커져요",
+        "key_points": [
+          "지난 10년간 기업 성장을 이끈 엔진들이 힘을 잃고 있어요.",
+          "반면 다른 성장 동력은 빠르게 커지고 있어요.",
+          "새로운 기술이 흔들리는 환경에서 수익성 있는 성장 영역을 찾는 데 도움이 돼요."
+        ],
+        "insights": [
+          "성장은 시장 전체가 아니라 세부 영역별로 갈리기 때문에 잘게 나눠 봐야 해요.",
+          "새 기술을 쓰면 수익성 높은 틈새를 더 정밀하게 찾을 수 있어요."
+        ],
+        "implications": "본문을 확인하지 못해 제목과 설명만 바탕으로 정리했어요. 구체적인 수치와 사례는 원문에서 확인해 보세요.",
+        "keywords": [
+          "성장 전략",
+          "세분화",
+          "신기술"
+        ],
+        "audience": "기업 전략·경영기획 담당자"
+      }
+    },
+    {
+      "id": "284cf3d8ce",
+      "sourceId": "kcci",
+      "sourceName": "대한상공회의소",
+      "category": "association",
+      "topic": "경제",
+      "org": null,
+      "title": "OECD 가입 30년, 한국경제 변화 분석 및 시사점 연구",
+      "url": "https://www.korcham.net/nCham/Service/Economy/appl/KcciReportDetail.asp?SEQ_NO_C010=20120946414&CHAM_CD=B001",
+      "pdfUrl": null,
+      "publishedAt": "2026-12-08",
+      "partial": false,
+      "summary": {
+        "one_line": "OECD 가입 30년, 소득·혁신은 크게 컸지만 규제·노동은 숙제예요",
+        "key_points": [
+          "1인당 GDP는 1996년 13,865달러에서 2025년 36,408달러로 2.6배 늘었고, PPP 기준으로는 OECD 평균의 72%에서 98%까지 올랐어요.",
+          "GDP 대비 R&D 비중은 5.1%로 OECD 2위예요. 삼극특허는 327건에서 4,914건으로 늘어 3위가 됐고, 시간당 노동생산성은 OECD 평균의 36%에서 81%로 올랐어요.",
+          "합계출산율은 1.57명에서 0.75명으로 줄어 OECD 최저예요. OECD 한국경제보고서 19권 중 규제와 노동시장 개혁 권고가 각각 18권에 실렸어요."
+        ],
+        "insights": [
+          "소득과 기술 지표는 OECD 평균 수준까지 따라왔지만, 생산성은 아직 평균 이하라서 성장 여력이 남아 있어요.",
+          "권고 내용은 시대마다 바뀌어도 규제와 노동 개혁은 30년째 빠지지 않아서, 풀리지 않은 구조 과제로 볼 수 있어요."
+        ],
+        "implications": "[\"기업은 네거티브 규제 전환, 성장 기준 기업 지원, 노동시장 이중구조 개선 같은 제도 변화를 눈여겨보세요. 생산성을 높일 AI 전환도 함께 챙겨야 해요.\",\"대한상의는 이런 제도 개선으로 경제 활력을 높여야 한다고 밝혔어요.\"]",
+        "keywords": [
+          "OECD 가입 30년",
+          "노동생산성",
+          "규제·노동 개혁"
+        ],
+        "audience": "경제정책 담당자, 기업 전략·정책 담당자"
+      }
+    }
+  ],
+  "digest": {
+    "headline": "성장은 잘게 쪼개 봐야 보여요",
+    "themes": [
+      {
+        "title": "성장 동력의 교체",
+        "summary": "맥킨지는 지난 10년의 성장 동력이 약해지고 새 기회가 커진다고 봐요. 대한상의는 OECD 가입 30년 동안 소득과 혁신이 크게 컸지만 이제 다른 과제가 남았다고 짚어요.",
+        "report_ids": [
+          "c7c57064c1",
+          "284cf3d8ce"
+        ]
+      },
+      {
+        "title": "평균이 아닌 세부 격차",
+        "summary": "맥킨지는 성장이 시장 전체가 아니라 세부 영역별로 갈린다고 해요. 대한상의도 소득과 기술은 평균 수준이지만 생산성은 평균 이하라고 해서, 영역별로 격차가 있음을 보여줘요.",
+        "report_ids": [
+          "c7c57064c1",
+          "284cf3d8ce"
+        ]
+      },
+      {
+        "title": "새 돌파구 찾기",
+        "summary": "맥킨지는 새 기술로 수익성 높은 틈새를 더 정밀하게 찾을 수 있다고 해요. 대한상의는 규제와 노동 개혁이 30년째 풀리지 않은 구조 과제라고 말해요.",
+        "report_ids": [
+          "c7c57064c1",
+          "284cf3d8ce"
+        ]
+      }
+    ],
+    "insights": [
+      "기업은 세부 영역에서 기회를 찾아야 하고, 한국 경제는 생산성이 평균 이하인 만큼 그 영역을 풀 여지가 커요.",
+      "새 기술로 틈새를 찾는 일은 규제와 노동 같은 구조 과제가 풀려야 더 빨리 성과로 이어질 수 있어요."
+    ],
+    "watch": [
+      "생산성이 OECD 평균까지 올라오는지 지켜봐요.",
+      "규제와 노동 개혁이 이번에는 실제로 진전되는지 지켜봐요."
+    ]
+  },
+  "generatedAt": "2026-12-08T14:03:22.807Z"
+}
