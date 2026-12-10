@@ -1,0 +1,130 @@
+{
+  "date": "2026-12-11",
+  "reports": [
+    {
+      "id": "0db7108144",
+      "sourceId": "mckinsey",
+      "sourceName": "McKinsey & Company",
+      "category": "consulting",
+      "topic": "경제",
+      "org": null,
+      "title": "Business value and disruption from AI",
+      "url": "https://www.mckinsey.com/mgi/our-research/business-value-and-disruption-from-ai",
+      "pdfUrl": null,
+      "publishedAt": "2026-12-10",
+      "partial": false,
+      "summary": {
+        "one_line": "AI가 2035년까지 최대 12조 달러 가치를 만들고 승자를 바꿔요",
+        "key_points": [
+          "AI로 2035년까지 최대 12조 달러 규모의 가치가 걸려 있어요.",
+          "AI는 전체 가치를 키우면서 그 가치를 누가 가져가는지도 흔들어요.",
+          "기업은 AI가 강화하는 경쟁 우위를 찾아 일찍 움직이라고 권해요."
+        ],
+        "insights": [
+          "AI의 이익이 모든 기업에 고르게 돌아가지 않고, 경쟁 우위가 있는 쪽으로 쏠릴 수 있어요.",
+          "시장 전체가 커져도 기존 강자가 자리를 잃을 수 있어서 선제 대응이 중요해요."
+        ],
+        "implications": "AI를 어디에 쓸지 고르기 전에 우리 회사의 강점이 AI로 더 커지는지부터 점검하세요. 본문을 확인하지 못해 세부 수치와 분석은 원문에서 확인해야 해요.",
+        "keywords": [
+          "AI 가치",
+          "산업 재편",
+          "경쟁 우위"
+        ],
+        "audience": "기업 경영진, 전략·AI 도입 담당자"
+      }
+    },
+    {
+      "id": "b2fc3b5b5d",
+      "sourceId": "mckinsey",
+      "sourceName": "McKinsey & Company",
+      "category": "consulting",
+      "topic": "경제",
+      "org": null,
+      "title": "The future of marketing: Unlocking enterprise growth with AI",
+      "url": "https://www.mckinsey.com/capabilities/growth-marketing-and-sales/our-insights/the-future-of-marketing-unlocking-enterprise-growth-with-ai",
+      "pdfUrl": null,
+      "publishedAt": "2026-12-10",
+      "partial": false,
+      "summary": {
+        "one_line": "에이전틱 AI로 마케팅을 성장 엔진으로 바꾸려면 조직 재설계가 필요해요.",
+        "key_points": [
+          "CEO는 마케팅에서 측정 가능한 성장을 기대해요.",
+          "CMO는 에이전틱 AI를 활용해 마케팅을 진짜 성장 엔진으로 재편할 수 있어요.",
+          "성공하려면 도구 도입만으로는 부족하고 조직을 다시 설계해야 해요."
+        ],
+        "insights": [
+          "AI 도입 자체보다 조직과 일하는 방식을 바꾸는 것이 성과를 좌우해요.",
+          "마케팅은 비용 부서가 아니라 성장 성과로 평가받는 방향으로 요구가 커지고 있어요."
+        ],
+        "implications": "[\"AI 도구를 들이기 전에 역할, 업무 흐름, 성과 지표를 먼저 점검해 보세요. 본문을 확인하지 못해 세부 수치와 사례는 원문에서 확인이 필요해요.\")",
+        "keywords": [
+          "에이전틱 AI",
+          "마케팅 혁신",
+          "조직 재설계"
+        ],
+        "audience": "CMO, 마케팅 책임자, 기업 경영진"
+      }
+    },
+    {
+      "id": "9fe26bc97f",
+      "sourceId": "kcci",
+      "sourceName": "대한상공회의소",
+      "category": "association",
+      "topic": "경제",
+      "org": null,
+      "title": "한일 LNG 공동조달의 경제적 효과 분석 보고서",
+      "url": "https://www.korcham.net/nCham/Service/Economy/appl/KcciReportDetail.asp?SEQ_NO_C010=20120946436&CHAM_CD=B001",
+      "pdfUrl": null,
+      "publishedAt": "2026-12-10",
+      "partial": false,
+      "summary": {
+        "one_line": "일본과 LNG 10%를 공동조달하면 연 1,614억원을 아껴요",
+        "key_points": [
+          "국내 LNG 수요의 10%(연 456만톤)를 일본과 공동조달해 단가를 3.1% 낮추면, 2026~2038년 연평균 1,052억원을 절감해요.",
+          "호르무즈 봉쇄 같은 공급 위기 때 저장·비축시설을 공동 활용하고 물량을 교환하면, 고가 긴급 구매 부담을 연 562억원 줄여요. 합치면 연 1,614억원이에요.",
+          "절감액 1,052억원은 국내에서 연 824억원 생산 증가, 379억원 부가가치, 431명 일자리 창출 효과로 이어져요."
+        ],
+        "insights": [
+          "물량이 작아 불리했던 연 100만톤 이하 중소 구매자일수록 협상력 개선 효과가 커서, 공동조달은 규모가 작은 구매자에게 더 유리해요.",
+          "공동조달은 비용 절감뿐 아니라 공급 위기 때 대응력을 높이는 안전장치이고, 전기·가스요금 인상 압력도 낮출 수 있어요."
+        ],
+        "implications": "**수요 규모와 계약조건이 비슷한 기업끼리 먼저 공동조달을 추진하고, 성공사례를 쌓은 뒤 범위를 넓히는 방안이 제시됐어요.** 물량 조정이나 도착지 변경이 어려워지는 점은 걸림돌이라 사전에 확인해야 해요.",
+        "keywords": [
+          "LNG 공동조달",
+          "한일 에너지 협력",
+          "공급 안보"
+        ],
+        "audience": "LNG 수입 기업, 발전 공기업, 에너지 정책 담당자"
+      }
+    }
+  ],
+  "digest": {
+    "headline": "규모와 준비가 승패를 가르는 하루예요",
+    "themes": [
+      {
+        "title": "AI가 바꾸는 기업 경쟁",
+        "summary": "맥킨지는 AI가 2035년까지 최대 12조 달러 가치를 만들고 승자를 바꿀 거라고 봐요. 마케팅 보고서는 에이전틱 AI로 성장하려면 조직 재설계가 필요하다고 해요.",
+        "report_ids": [
+          "0db7108144",
+          "b2fc3b5b5d"
+        ]
+      },
+      {
+        "title": "뭉쳐서 얻는 협상력",
+        "summary": "대한상의는 일본과 LNG 10%를 공동조달하면 연 1,614억원을 아낀다고 분석해요. 특히 물량이 작은 구매자에게 효과가 커요.",
+        "report_ids": [
+          "9fe26bc97f"
+        ]
+      }
+    ],
+    "insights": [
+      "AI 이익은 고르게 나뉘지 않고, 조직을 먼저 바꾼 기업에 쏠릴 가능성이 커요.",
+      "AI 시장과 LNG 시장 모두 불리한 위치의 참여자가 전략적 선택으로 격차를 줄일 수 있다는 점이 비슷해요."
+    ],
+    "watch": [
+      "AI 도입 기업이 조직과 업무 방식을 얼마나 바꾸는지 지켜봐요.",
+      "한일 LNG 공동조달이 실제 협의로 이어질지 지켜봐요."
+    ]
+  },
+  "generatedAt": "2026-12-10T17:53:34.858Z"
+}
