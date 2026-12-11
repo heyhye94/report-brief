@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T17:53:34.860Z",
+  "updatedAt": "2026-12-11T19:11:46.325Z",
   "categories": {
     "institute": "정출연·연구기관",
     "consulting": "컨설팅펌",
@@ -47,7 +47,7 @@
       "url": "https://www.kif.re.kr/kif4/publication/pub_list?mid=10",
       "health": {
         "ok": true,
-        "listed": 1,
+        "listed": 0,
         "new": 0
       }
     },
@@ -103,7 +103,7 @@
       "health": {
         "ok": true,
         "listed": 20,
-        "new": 0
+        "new": 1
       }
     },
     {
@@ -156,8 +156,8 @@
       "url": "https://www.strategy-business.com/",
       "health": {
         "ok": true,
-        "listed": 7,
-        "new": 1
+        "listed": 8,
+        "new": 0
       }
     },
     {
@@ -189,11 +189,16 @@
       "health": {
         "ok": true,
         "listed": 15,
-        "new": 3
+        "new": 1
       }
     }
   ],
   "days": [
+    {
+      "date": "2026-12-12",
+      "count": 2,
+      "headline": "숫자도 공급망도 안정성이 핵심이에요"
+    },
     {
       "date": "2026-12-11",
       "count": 3,
