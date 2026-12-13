@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T17:53:48.477Z",
+  "updatedAt": "2026-12-13T17:13:18.855Z",
   "categories": {
     "institute": "정출연·연구기관",
     "consulting": "컨설팅펌",
@@ -46,9 +46,8 @@
       "category": "institute",
       "url": "https://www.kif.re.kr/kif4/publication/pub_list?mid=10",
       "health": {
-        "ok": true,
-        "listed": 0,
-        "new": 0
+        "ok": false,
+        "error": "fetch failed"
       }
     },
     {
@@ -156,7 +155,7 @@
       "url": "https://www.strategy-business.com/",
       "health": {
         "ok": true,
-        "listed": 6,
+        "listed": 5,
         "new": 2
       }
     },
