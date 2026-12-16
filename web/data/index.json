@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T22:50:08.680Z",
+  "updatedAt": "2026-12-16T14:04:51.449Z",
   "categories": {
     "institute": "정출연·연구기관",
     "consulting": "컨설팅펌",
@@ -15,7 +15,7 @@
       "health": {
         "ok": true,
         "listed": 10,
-        "new": 1
+        "new": 0
       }
     },
     {
@@ -24,9 +24,8 @@
       "category": "institute",
       "url": "https://www.kiep.go.kr/gallery.es?mid=a10101010000&bid=0001",
       "health": {
-        "ok": true,
-        "listed": 10,
-        "new": 0
+        "ok": false,
+        "error": "fetch failed"
       }
     },
     {
@@ -79,8 +78,9 @@
       "category": "government",
       "url": "https://www.korea.kr/archive/expDocList.do",
       "health": {
-        "ok": false,
-        "error": "fetch failed"
+        "ok": true,
+        "listed": 9,
+        "new": 0
       }
     },
     {
@@ -124,7 +124,7 @@
       "health": {
         "ok": true,
         "listed": 15,
-        "new": 5
+        "new": 1
       }
     },
     {
@@ -135,7 +135,7 @@
       "health": {
         "ok": true,
         "listed": 15,
-        "new": 1
+        "new": 0
       }
     },
     {
@@ -155,8 +155,8 @@
       "url": "https://www.strategy-business.com/",
       "health": {
         "ok": true,
-        "listed": 7,
-        "new": 1
+        "listed": 6,
+        "new": 0
       }
     },
     {
@@ -177,7 +177,7 @@
       "health": {
         "ok": true,
         "listed": 10,
-        "new": 0
+        "new": 1
       }
     },
     {
@@ -195,8 +195,8 @@
   "days": [
     {
       "date": "2026-12-16",
-      "count": 2,
-      "headline": "맥킨지 두 보고서, 데이터를 믿는 법을 말해요"
+      "count": 4,
+      "headline": "AI도 경제안보도 기반 관리가 승부를 가르고 있어요"
     },
     {
       "date": "2026-12-15",
