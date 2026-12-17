@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T14:04:51.449Z",
+  "updatedAt": "2026-12-17T09:26:11.835Z",
   "categories": {
     "institute": "정출연·연구기관",
     "consulting": "컨설팅펌",
@@ -24,8 +24,9 @@
       "category": "institute",
       "url": "https://www.kiep.go.kr/gallery.es?mid=a10101010000&bid=0001",
       "health": {
-        "ok": false,
-        "error": "fetch failed"
+        "ok": true,
+        "listed": 10,
+        "new": 0
       }
     },
     {
@@ -124,7 +125,7 @@
       "health": {
         "ok": true,
         "listed": 15,
-        "new": 1
+        "new": 0
       }
     },
     {
@@ -177,7 +178,7 @@
       "health": {
         "ok": true,
         "listed": 10,
-        "new": 1
+        "new": 0
       }
     },
     {
@@ -193,6 +194,11 @@
     }
   ],
   "days": [
+    {
+      "date": "2026-12-17",
+      "count": 1,
+      "headline": null
+    },
     {
       "date": "2026-12-16",
       "count": 4,
