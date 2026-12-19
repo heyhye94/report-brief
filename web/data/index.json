@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T09:18:20.912Z",
+  "updatedAt": "2026-12-19T08:58:52.293Z",
   "categories": {
     "institute": "정출연·연구기관",
     "consulting": "컨설팅펌",
@@ -37,7 +37,7 @@
       "health": {
         "ok": true,
         "listed": 13,
-        "new": 1
+        "new": 0
       }
     },
     {
@@ -79,8 +79,9 @@
       "category": "government",
       "url": "https://www.korea.kr/archive/expDocList.do",
       "health": {
-        "ok": false,
-        "error": "fetch failed"
+        "ok": true,
+        "listed": 9,
+        "new": 0
       }
     },
     {
@@ -124,7 +125,7 @@
       "health": {
         "ok": true,
         "listed": 15,
-        "new": 1
+        "new": 2
       }
     },
     {
@@ -135,7 +136,7 @@
       "health": {
         "ok": true,
         "listed": 15,
-        "new": 1
+        "new": 0
       }
     },
     {
@@ -155,7 +156,7 @@
       "url": "https://www.strategy-business.com/",
       "health": {
         "ok": true,
-        "listed": 8,
+        "listed": 7,
         "new": 1
       }
     },
@@ -193,6 +194,11 @@
     }
   ],
   "days": [
+    {
+      "date": "2026-12-19",
+      "count": 1,
+      "headline": null
+    },
     {
       "date": "2026-12-18",
       "count": 2,
