@@ -16,6 +16,7 @@
     ],
     "kiep": [
       "list_no=12769",
+      "list_no=12771",
       "list_no=12770",
       "list_no=12721",
       "list_no=12704",
@@ -112,8 +113,8 @@
       "https://www.bok.or.kr/portal/bbs/B0000357/view.do?nttId=10077394&menuNo=201127"
     ],
     "mckinsey": [
-      "https://www.mckinsey.com/capabilities/people-and-organization/our-insights/leading-change-at-a-legacy-institution-lessons-from-the-world-bank",
       "https://www.mckinsey.com/cn/our-insights/our-insights/chinese-fashion-brands-rise-from-domestic-champions-to-global-challengers",
+      "https://www.mckinsey.com/capabilities/people-and-organization/our-insights/leading-change-at-a-legacy-institution-lessons-from-the-world-bank",
       "https://www.mckinsey.com/mgi/our-research/economic-conditions-outlook",
       "https://www.mckinsey.com/industries/financial-services/our-insights/pricing-to-win-in-corporate-and-commercial-banking",
       "https://www.mckinsey.com/industries/financial-services/our-insights/beyond-the-balance-sheet-technology-is-reshaping-commercial-deposits",
@@ -125,9 +126,9 @@
       "https://www.mckinsey.com/industries/financial-services/our-insights/the-future-of-us-consumer-cards-competing-beyond-the-rewards-race",
       "https://www.mckinsey.com/industries/technology-media-and-telecommunications/our-insights/competing-in-an-escalation-era-six-strategies-for-tech-media-and-telecom",
       "https://www.mckinsey.com/au/our-insights/ai-in-the-australian-for-purpose-sector-how-to-pilot-safely",
-      "https://www.mckinsey.com/capabilities/growth-marketing-and-sales/our-insights/rethinking-work-for-the-ai-era-a-conversation-with-ukgs-prakash-kota",
-      "https://www.mckinsey.com/featured-insights/insights-on-europe/podcasts-and-videos/europe-on-the-move-a-conversation-with-eqts-christian-sinding",
       "https://www.mckinsey.com/mgi/our-research/mckinsey-global-institute-2026-in-charts",
+      "https://www.mckinsey.com/featured-insights/insights-on-europe/podcasts-and-videos/europe-on-the-move-a-conversation-with-eqts-christian-sinding",
+      "https://www.mckinsey.com/capabilities/growth-marketing-and-sales/our-insights/rethinking-work-for-the-ai-era-a-conversation-with-ukgs-prakash-kota",
       "https://www.mckinsey.com/capabilities/strategy-and-corporate-finance/our-insights/the-trust-imperative-getting-ai-era-financial-metrics-right",
       "https://www.mckinsey.com/capabilities/operations/our-insights/state-of-customer-care-2027-leaders-pull-ahead-in-race-to-agentic-value",
       "https://www.mckinsey.com/capabilities/strategy-and-corporate-finance/our-insights/a-new-way-to-forecast-and-shape-the-future",
@@ -260,6 +261,8 @@
       "no=2981"
     ],
     "kcci": [
+      "SEQ_NO_C010=20120946555",
+      "SEQ_NO_C010=20120946554",
       "SEQ_NO_C010=20120946534",
       "SEQ_NO_C010=20120946514",
       "SEQ_NO_C010=20120946494",
@@ -375,6 +378,7 @@
       "https://www.strategy-business.com/article/Focusing-on-missions",
       "https://www.strategy-business.com/article/Power-moves",
       "https://www.strategy-business.com/article/Robotic-seals-and-bionic-limbs-How-Japan-is-creating-opportunity-for-medtech",
+      "https://www.strategy-business.com/article/e.l.f.-Beauty-and-rhode-are-giving-the-beauty-business-a-makeover",
       "https://www.strategy-business.com/article/10116",
       "https://www.strategy-business.com/article/17575",
       "https://www.strategy-business.com/article/07306",
@@ -386,7 +390,6 @@
       "https://www.strategy-business.com/article/10-Principles-for-Modernizing-Your-Companys-Technology",
       "https://www.strategy-business.com/article/10312",
       "https://www.strategy-business.com/article/sb-Trend-Watch-Female-Board-Members-on-the-Rise",
-      "https://www.strategy-business.com/article/e.l.f.-Beauty-and-rhode-are-giving-the-beauty-business-a-makeover",
       "https://www.strategy-business.com/article/09312b",
       "https://www.strategy-business.com/article/00318",
       "https://www.strategy-business.com/article/A-Guide-to-Organization-Design",

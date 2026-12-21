@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T09:08:25.711Z",
+  "updatedAt": "2026-12-21T10:15:28.521Z",
   "categories": {
     "institute": "정출연·연구기관",
     "consulting": "컨설팅펌",
@@ -79,8 +79,9 @@
       "category": "government",
       "url": "https://www.korea.kr/archive/expDocList.do",
       "health": {
-        "ok": false,
-        "error": "fetch failed"
+        "ok": true,
+        "listed": 9,
+        "new": 0
       }
     },
     {
@@ -188,11 +189,16 @@
       "health": {
         "ok": true,
         "listed": 15,
-        "new": 0
+        "new": 2
       }
     }
   ],
   "days": [
+    {
+      "date": "2026-12-21",
+      "count": 1,
+      "headline": null
+    },
     {
       "date": "2026-12-19",
       "count": 1,
