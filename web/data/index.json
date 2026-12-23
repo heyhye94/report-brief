@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T09:57:07.041Z",
+  "updatedAt": "2026-12-23T09:42:25.217Z",
   "categories": {
     "institute": "정출연·연구기관",
     "consulting": "컨설팅펌",
@@ -37,7 +37,7 @@
       "health": {
         "ok": true,
         "listed": 13,
-        "new": 1
+        "new": 0
       }
     },
     {
@@ -57,8 +57,9 @@
       "category": "institute",
       "url": "https://www.hri.co.kr/kor/main",
       "health": {
-        "ok": false,
-        "error": "HTTP 403 https://www.hri.co.kr/kor/main"
+        "ok": true,
+        "listed": 10,
+        "new": 0
       }
     },
     {
@@ -78,8 +79,9 @@
       "category": "government",
       "url": "https://www.korea.kr/archive/expDocList.do",
       "health": {
-        "ok": false,
-        "error": "fetch failed"
+        "ok": true,
+        "listed": 7,
+        "new": 0
       }
     },
     {
@@ -134,7 +136,7 @@
       "health": {
         "ok": true,
         "listed": 15,
-        "new": 1
+        "new": 0
       }
     },
     {
@@ -154,7 +156,7 @@
       "url": "https://www.strategy-business.com/",
       "health": {
         "ok": true,
-        "listed": 6,
+        "listed": 8,
         "new": 1
       }
     },
@@ -176,7 +178,7 @@
       "health": {
         "ok": true,
         "listed": 10,
-        "new": 0
+        "new": 1
       }
     },
     {
@@ -187,11 +189,16 @@
       "health": {
         "ok": true,
         "listed": 15,
-        "new": 0
+        "new": 1
       }
     }
   ],
   "days": [
+    {
+      "date": "2026-12-23",
+      "count": 2,
+      "headline": "바뀌는 환경에 제도를 잘 쓰는 게 중요해요"
+    },
     {
       "date": "2026-12-22",
       "count": 1,

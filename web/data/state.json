@@ -114,9 +114,9 @@
       "https://www.bok.or.kr/portal/bbs/B0000357/view.do?nttId=10077394&menuNo=201127"
     ],
     "mckinsey": [
-      "https://www.mckinsey.com/capabilities/people-and-organization/our-insights/leading-change-at-a-legacy-institution-lessons-from-the-world-bank",
       "https://www.mckinsey.com/cn/our-insights/our-insights/chinese-fashion-brands-rise-from-domestic-champions-to-global-challengers",
       "https://www.mckinsey.com/mgi/our-research/economic-conditions-outlook",
+      "https://www.mckinsey.com/capabilities/people-and-organization/our-insights/leading-change-at-a-legacy-institution-lessons-from-the-world-bank",
       "https://www.mckinsey.com/industries/financial-services/our-insights/pricing-to-win-in-corporate-and-commercial-banking",
       "https://www.mckinsey.com/industries/financial-services/our-insights/beyond-the-balance-sheet-technology-is-reshaping-commercial-deposits",
       "https://www.mckinsey.com/capabilities/tech-and-ai/our-insights/how-agentic-modernization-can-break-the-tech-debt-spiral-to-enable-ai-at-scale",
@@ -124,8 +124,8 @@
       "https://www.mckinsey.com/industries/industrials/our-insights/beyond-backup-the-new-economics-of-battery-storage-at-ai-data-centers",
       "https://www.mckinsey.com/capabilities/m-and-a/our-insights/from-muscle-to-momentum-the-velocity-premium-in-synergy-realization",
       "https://www.mckinsey.com/capabilities/tech-and-ai/our-insights/agents-need-master-data-management-and-it-needs-them",
-      "https://www.mckinsey.com/industries/technology-media-and-telecommunications/our-insights/competing-in-an-escalation-era-six-strategies-for-tech-media-and-telecom",
       "https://www.mckinsey.com/industries/financial-services/our-insights/the-future-of-us-consumer-cards-competing-beyond-the-rewards-race",
+      "https://www.mckinsey.com/industries/technology-media-and-telecommunications/our-insights/competing-in-an-escalation-era-six-strategies-for-tech-media-and-telecom",
       "https://www.mckinsey.com/au/our-insights/ai-in-the-australian-for-purpose-sector-how-to-pilot-safely",
       "https://www.mckinsey.com/mgi/our-research/mckinsey-global-institute-2026-in-charts",
       "https://www.mckinsey.com/featured-insights/insights-on-europe/podcasts-and-videos/europe-on-the-move-a-conversation-with-eqts-christian-sinding",
@@ -240,6 +240,7 @@
       "https://www.ey.com/ko_kr/insights/geostrategy/geopolitical-risks-and-korean-supply-chains"
     ],
     "kita": [
+      "no=3010",
       "no=3007",
       "no=3008",
       "no=3006",
@@ -263,6 +264,7 @@
       "no=2981"
     ],
     "kcci": [
+      "SEQ_NO_C010=20120946574",
       "SEQ_NO_C010=20120946555",
       "SEQ_NO_C010=20120946554",
       "SEQ_NO_C010=20120946534",
@@ -304,6 +306,7 @@
       "SEQ_NO_C010=20120945934"
     ],
     "korea-expdoc": [
+      "docId=42002",
       "docId=41994",
       "docId=41990",
       "docId=41989",
@@ -379,16 +382,18 @@
       "https://www.strategy-business.com/article/How-neocloud-Nscale-is-navigating-the-AI-infrastructure-boom",
       "https://www.strategy-business.com/article/Focusing-on-missions",
       "https://www.strategy-business.com/article/Power-moves",
+      "https://www.strategy-business.com/article/Who-Will-Insure-Self-Driving-Cars",
+      "https://www.strategy-business.com/article/07306",
+      "https://www.strategy-business.com/article/Robotic-seals-and-bionic-limbs-How-Japan-is-creating-opportunity-for-medtech",
+      "https://www.strategy-business.com/article/11518",
+      "https://www.strategy-business.com/article/re00142",
       "https://www.strategy-business.com/article/09215",
       "https://www.strategy-business.com/article/Why-do-large-projects-go-over-budget",
       "https://www.strategy-business.com/article/How-Fearless-Organizations-Succeed",
-      "https://www.strategy-business.com/article/Robotic-seals-and-bionic-limbs-How-Japan-is-creating-opportunity-for-medtech",
       "https://www.strategy-business.com/article/e.l.f.-Beauty-and-rhode-are-giving-the-beauty-business-a-makeover",
       "https://www.strategy-business.com/article/10116",
       "https://www.strategy-business.com/article/17575",
-      "https://www.strategy-business.com/article/07306",
       "https://www.strategy-business.com/article/re00044",
-      "https://www.strategy-business.com/article/11518",
       "https://www.strategy-business.com/article/Danahers-Instruments-of-Change",
       "https://www.strategy-business.com/article/Rethinking-total-reward-strategies",
       "https://www.strategy-business.com/article/10-Principles-for-Modernizing-Your-Companys-Technology",
@@ -410,7 +415,6 @@
       "https://www.strategy-business.com/article/16459",
       "https://www.strategy-business.com/article/00128",
       "https://www.strategy-business.com/article/07402",
-      "https://www.strategy-business.com/article/Who-Will-Insure-Self-Driving-Cars",
       "https://www.strategy-business.com/article/00275"
     ],
     "samil-pwc": [
