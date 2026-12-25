@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T09:58:15.519Z",
+  "updatedAt": "2026-12-25T10:00:30.746Z",
   "categories": {
     "institute": "정출연·연구기관",
     "consulting": "컨설팅펌",
@@ -37,7 +37,7 @@
       "health": {
         "ok": true,
         "listed": 13,
-        "new": 1
+        "new": 0
       }
     },
     {
@@ -157,7 +157,7 @@
       "health": {
         "ok": true,
         "listed": 8,
-        "new": 1
+        "new": 0
       }
     },
     {
@@ -189,7 +189,7 @@
       "health": {
         "ok": true,
         "listed": 15,
-        "new": 1
+        "new": 0
       }
     }
   ],
